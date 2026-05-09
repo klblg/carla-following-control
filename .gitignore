@@ -1,0 +1,21 @@
+# Large files
+data.zip
+*.zip
+
+# Dataset / outputs
+data/
+datasets/
+outputs/
+checkpoints/
+logs/
+
+# Models
+*.pt
+*.pth
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
